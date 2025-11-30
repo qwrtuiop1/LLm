@@ -1,0 +1,42 @@
+# 最小依赖集（核心功能）
+# FastAPI相关
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# 数据库（核心）
+sqlalchemy[asyncio]==2.0.23
+asyncpg==0.29.0
+
+# Neo4j
+neo4j==5.14.0
+
+# InfluxDB
+influxdb-client==1.38.0
+
+# MinIO
+minio==7.2.0
+
+# JWT认证
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# HTTP客户端
+httpx==0.25.1
+
+# 工具库
+python-multipart==0.0.6
+python-dotenv==1.0.0
+
+# 开发工具（可选）
+# pytest==7.4.3
+# pytest-asyncio==0.21.1
+# black==23.11.0
+# flake8==6.1.0
+
+
+
+
+
+
